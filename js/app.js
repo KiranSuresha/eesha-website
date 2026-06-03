@@ -12,7 +12,7 @@ const COLLECTION_PRODUCTS = {
     category: "Saree",
     tag: "Sarees Showcase",
     code: "ESH-HL-01",
-    image: "1.png",
+    image: "assets/saree-chanderi.png",
     colors: ["sienna", "peach"],
     specifications: {
       fabric: "Pure Handloom Chanderi Silk-Cotton",
@@ -30,7 +30,7 @@ const COLLECTION_PRODUCTS = {
     category: "Saree",
     tag: "Sarees Showcase",
     code: "ESH-HL-02",
-    image: "2.png",
+    image: "assets/saree-ajrakh.png",
     colors: ["ochre", "charcoal"],
     specifications: {
       fabric: "Pure Mulberry Tussar Silk",
@@ -48,7 +48,7 @@ const COLLECTION_PRODUCTS = {
     category: "Dress Material",
     tag: "Dress Materials Showcase",
     code: "ESH-HL-03",
-    image: "3.png",
+    image: "assets/dress-maheshwari.png",
     colors: ["ochre", "peach"],
     specifications: {
       fabric: "Organic Giza Cotton & Linen",
@@ -66,7 +66,7 @@ const COLLECTION_PRODUCTS = {
     category: "Salwar",
     tag: "Salwars Showcase",
     code: "ESH-FS-01",
-    image: "24282.jpeg",
+    image: "assets/salwar-silk.jpeg",
     colors: ["sienna", "maroon"],
     specifications: {
       fabric: "Hand-spun Raw Katia Silk",
@@ -84,7 +84,7 @@ const COLLECTION_PRODUCTS = {
     category: "Saree",
     tag: "Sarees Showcase",
     code: "ESH-FS-02",
-    image: "24307.jpg",
+    image: "assets/saree-banarasi.jpg",
     colors: ["maroon", "ochre"],
     specifications: {
       fabric: "Pure Katan Silk with Fine Gold Zari",
@@ -102,7 +102,7 @@ const COLLECTION_PRODUCTS = {
     category: "Kurthi",
     tag: "Salwars Showcase",
     code: "ESH-EG-01",
-    image: "25038.jpeg",
+    image: "assets/kurthi-linen.jpeg",
     colors: ["charcoal", "peach"],
     specifications: {
       fabric: "100% Belgian Flax-Linen",
@@ -120,7 +120,7 @@ const COLLECTION_PRODUCTS = {
     category: "Dress Material",
     tag: "Dress Materials Showcase",
     code: "ESH-EG-02",
-    image: "25835.jpeg",
+    image: "assets/dress-khadi.jpeg",
     colors: ["peach", "sienna"],
     specifications: {
       fabric: "Organic Khadi-Linen Blend",
